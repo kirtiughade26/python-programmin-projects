@@ -1,0 +1,5 @@
+=== Portfolio Summary ===
+AAPL: 180 shares @ $180 each = $32400
+AMZN: 135 shares @ $135 each = $18225
+
+Total Investment Value = $50625
